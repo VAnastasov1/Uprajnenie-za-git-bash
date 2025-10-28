@@ -1,0 +1,14 @@
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\bin\Debug\net8.0\PrimeNumbersCollection.exe
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\bin\Debug\net8.0\PrimeNumbersCollection.deps.json
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\bin\Debug\net8.0\PrimeNumbersCollection.runtimeconfig.json
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\bin\Debug\net8.0\PrimeNumbersCollection.dll
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\bin\Debug\net8.0\PrimeNumbersCollection.pdb
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\obj\Debug\net8.0\PrimeNumbersCollection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\obj\Debug\net8.0\PrimeNumbersCollection.AssemblyInfoInputs.cache
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\obj\Debug\net8.0\PrimeNumbersCollection.AssemblyInfo.cs
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\obj\Debug\net8.0\PrimeNumbersCollection.csproj.CoreCompileInputs.cache
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\obj\Debug\net8.0\PrimeNumbersCollection.dll
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\obj\Debug\net8.0\refint\PrimeNumbersCollection.dll
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\obj\Debug\net8.0\PrimeNumbersCollection.pdb
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\obj\Debug\net8.0\PrimeNumbersCollection.genruntimeconfig.cache
+C:\Users\1212-6\Documents\Valentin 11A\PrimeNumbersCollection\PrimeNumbersCollection\obj\Debug\net8.0\ref\PrimeNumbersCollection.dll

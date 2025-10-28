@@ -1,0 +1,8 @@
+C:\Users\1212-6\Documents\Valentin 11A\CalculatorTests\Calculator\bin\Debug\Calculator.exe.config
+C:\Users\1212-6\Documents\Valentin 11A\CalculatorTests\Calculator\bin\Debug\Calculator.exe
+C:\Users\1212-6\Documents\Valentin 11A\CalculatorTests\Calculator\bin\Debug\Calculator.pdb
+C:\Users\1212-6\Documents\Valentin 11A\CalculatorTests\Calculator\obj\Debug\Calculator.csproj.AssemblyReference.cache
+C:\Users\1212-6\Documents\Valentin 11A\CalculatorTests\Calculator\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+C:\Users\1212-6\Documents\Valentin 11A\CalculatorTests\Calculator\obj\Debug\Calculator.exe
+C:\Users\1212-6\Documents\Valentin 11A\CalculatorTests\Calculator\obj\Debug\Calculator.pdb
+C:\Users\1212-6\Documents\Valentin 11A\CalculatorTests\Calculator\obj\Debug\Calculator.exe.config

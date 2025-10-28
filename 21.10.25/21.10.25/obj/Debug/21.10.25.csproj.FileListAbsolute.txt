@@ -1,0 +1,8 @@
+C:\Users\1212-6\Documents\Valentin 11A\21.10.25\21.10.25\bin\Debug\21.10.25.exe.config
+C:\Users\1212-6\Documents\Valentin 11A\21.10.25\21.10.25\bin\Debug\21.10.25.exe
+C:\Users\1212-6\Documents\Valentin 11A\21.10.25\21.10.25\bin\Debug\21.10.25.pdb
+C:\Users\1212-6\Documents\Valentin 11A\21.10.25\21.10.25\obj\Debug\21.10.25.csproj.AssemblyReference.cache
+C:\Users\1212-6\Documents\Valentin 11A\21.10.25\21.10.25\obj\Debug\21.10.25.csproj.CoreCompileInputs.cache
+C:\Users\1212-6\Documents\Valentin 11A\21.10.25\21.10.25\obj\Debug\21.10.25.exe
+C:\Users\1212-6\Documents\Valentin 11A\21.10.25\21.10.25\obj\Debug\21.10.25.pdb
+C:\Users\1212-6\Documents\Valentin 11A\21.10.25\21.10.25\obj\Debug\21.10.25.exe.config

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "izpitvane 14.12.25", "izpitvane 14.12.25.csproj", "{17E84FAA-65B7-44BD-8E23-B3A4D8B361AB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IsPositiveNum", "..\IsPositiveNum\IsPositiveNum.csproj", "{2710642D-D0C6-4887-8F70-0FDF7A06B00F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{17E84FAA-65B7-44BD-8E23-B3A4D8B361AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17E84FAA-65B7-44BD-8E23-B3A4D8B361AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17E84FAA-65B7-44BD-8E23-B3A4D8B361AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17E84FAA-65B7-44BD-8E23-B3A4D8B361AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2710642D-D0C6-4887-8F70-0FDF7A06B00F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2710642D-D0C6-4887-8F70-0FDF7A06B00F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2710642D-D0C6-4887-8F70-0FDF7A06B00F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2710642D-D0C6-4887-8F70-0FDF7A06B00F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {48417D06-D93A-49D3-8354-D5B48340EB4D}
+	EndGlobalSection
+EndGlobal

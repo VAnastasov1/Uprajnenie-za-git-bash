@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1212-6\\Documents\\Valentin 11A\\CalculatorTests\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16A7F1DF-E468-449E-9BC3-71CF2BAC7F43}|MsTestCalculator\\MsTestCalculator.csproj|C:\\Users\\1212-6\\Documents\\Valentin 11A\\CalculatorTests\\mstestcalculator\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16A7F1DF-E468-449E-9BC3-71CF2BAC7F43}|MsTestCalculator\\MsTestCalculator.csproj|solutionrelative:mstestcalculator\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8152D038-29CF-426F-B7B0-F1B209776CFA}|NUnitTestCalculator\\NUnitTestCalculator.csproj|c:\\users\\1212-6\\documents\\valentin 11a\\calculatortests\\nunittestcalculator\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8152D038-29CF-426F-B7B0-F1B209776CFA}|NUnitTestCalculator\\NUnitTestCalculator.csproj|solutionrelative:nunittestcalculator\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF8C278-6429-404A-B291-1A5D72B150C3}|Calculator\\Calculator.csproj|C:\\Users\\1212-6\\Documents\\Valentin 11A\\CalculatorTests\\calculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF8C278-6429-404A-B291-1A5D72B150C3}|Calculator\\Calculator.csproj|solutionrelative:calculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF8C278-6429-404A-B291-1A5D72B150C3}|Calculator\\Calculator.csproj|C:\\Users\\1212-6\\Documents\\Valentin 11A\\CalculatorTests\\calculator\\calculatorclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF8C278-6429-404A-B291-1A5D72B150C3}|Calculator\\Calculator.csproj|solutionrelative:calculator\\calculatorclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 142,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\1212-6\\Documents\\Valentin 11A\\CalculatorTests\\NUnitTestCalculator\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "NUnitTestCalculator\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\1212-6\\Documents\\Valentin 11A\\CalculatorTests\\NUnitTestCalculator\\UnitTest1.cs",
+              "RelativeToolTip": "NUnitTestCalculator\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T11:24:39.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\1212-6\\Documents\\Valentin 11A\\CalculatorTests\\MsTestCalculator\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "MsTestCalculator\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\1212-6\\Documents\\Valentin 11A\\CalculatorTests\\MsTestCalculator\\UnitTest1.cs",
+              "RelativeToolTip": "MsTestCalculator\\UnitTest1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwEEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T11:18:08.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1212-6\\Documents\\Valentin 11A\\CalculatorTests\\Calculator\\Program.cs",
+              "RelativeDocumentMoniker": "Calculator\\Program.cs",
+              "ToolTip": "C:\\Users\\1212-6\\Documents\\Valentin 11A\\CalculatorTests\\Calculator\\Program.cs",
+              "RelativeToolTip": "Calculator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T10:31:47.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CalculatorClass.cs",
+              "DocumentMoniker": "C:\\Users\\1212-6\\Documents\\Valentin 11A\\CalculatorTests\\Calculator\\CalculatorClass.cs",
+              "RelativeDocumentMoniker": "Calculator\\CalculatorClass.cs",
+              "ToolTip": "C:\\Users\\1212-6\\Documents\\Valentin 11A\\CalculatorTests\\Calculator\\CalculatorClass.cs",
+              "RelativeToolTip": "Calculator\\CalculatorClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T10:45:19.494Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
